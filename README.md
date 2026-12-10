@@ -43,9 +43,9 @@ Modern bot hosting and deployment platforms.| Powerful APIs, websites and develo
 
 | PROJECT | DESCRIPTION |
 |---|---|
-| [👑 TEDDY-XMD](https://github.com/Teddyxmd/TEDDY-XMD) | WhatsApp Automation Bot |
+| [👑 TEDDY-XMD](https://github.com/Teddytechinc/TEDDY-XMD-ULTRA) | WhatsApp Automation Bot |
 | TEDDY-XMD ULTRA | Advanced WhatsApp Bot |
-| [☁️ TEDDY-X-HOST](https://github.com/imteddytech/Teddy-x-host) | Bot Hosting & Deployment |
+| [☁️ TEDDY-X-HOST](https://teddyxhost.new.tg) | Bot Hosting & Deployment |
 | [⚡ TEDDY TECH API](https://teddytechapi.vercel.app/) | Developer API Platform |
 
 <h2 align="center">⚡ TECHNOLOGIES & TOOLS</h2>
